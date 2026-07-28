@@ -1,0 +1,11 @@
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/obj/Debug/net10.0/FutureFund.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/obj/Debug/net10.0/FutureFund.Domain.AssemblyInfoInputs.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/obj/Debug/net10.0/FutureFund.Domain.AssemblyInfo.cs
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/obj/Debug/net10.0/FutureFund.Domain.csproj.CoreCompileInputs.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/bin/Debug/net10.0/FutureFund.Domain.deps.json
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/bin/Debug/net10.0/FutureFund.Domain.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/bin/Debug/net10.0/FutureFund.Domain.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/obj/Debug/net10.0/FutureFund.Domain.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/obj/Debug/net10.0/refint/FutureFund.Domain.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/obj/Debug/net10.0/FutureFund.Domain.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Domain/obj/Debug/net10.0/ref/FutureFund.Domain.dll

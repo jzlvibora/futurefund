@@ -1,0 +1,17 @@
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/bin/Debug/net10.0/FutureFund.Application.deps.json
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/bin/Debug/net10.0/FutureFund.Application.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/bin/Debug/net10.0/FutureFund.Application.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/bin/Debug/net10.0/FutureFund.Contracts.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/bin/Debug/net10.0/FutureFund.Domain.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/bin/Debug/net10.0/FutureFund.Domain.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/bin/Debug/net10.0/FutureFund.Contracts.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/FutureFund.Application.csproj.AssemblyReference.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/FutureFund.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/FutureFund.Application.AssemblyInfoInputs.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/FutureFund.Application.AssemblyInfo.cs
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/FutureFund.Application.csproj.CoreCompileInputs.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/FutureFu.288A5CFB.Up2Date
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/FutureFund.Application.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/refint/FutureFund.Application.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/FutureFund.Application.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Application/obj/Debug/net10.0/ref/FutureFund.Application.dll

@@ -1,0 +1,11 @@
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/bin/Debug/net10.0/FutureFund.Contracts.deps.json
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/bin/Debug/net10.0/FutureFund.Contracts.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/bin/Debug/net10.0/FutureFund.Contracts.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/obj/Debug/net10.0/FutureFund.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/obj/Debug/net10.0/FutureFund.Contracts.AssemblyInfoInputs.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/obj/Debug/net10.0/FutureFund.Contracts.AssemblyInfo.cs
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/obj/Debug/net10.0/FutureFund.Contracts.csproj.CoreCompileInputs.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/obj/Debug/net10.0/FutureFund.Contracts.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/obj/Debug/net10.0/refint/FutureFund.Contracts.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/obj/Debug/net10.0/FutureFund.Contracts.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Contracts/obj/Debug/net10.0/ref/FutureFund.Contracts.dll

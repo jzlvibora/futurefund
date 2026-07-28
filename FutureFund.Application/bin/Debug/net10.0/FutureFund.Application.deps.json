@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FutureFund.Application/1.0.0": {
+        "dependencies": {
+          "FutureFund.Contracts": "1.0.0",
+          "FutureFund.Domain": "1.0.0"
+        },
+        "runtime": {
+          "FutureFund.Application.dll": {}
+        }
+      },
+      "FutureFund.Contracts/1.0.0": {
+        "runtime": {
+          "FutureFund.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "FutureFund.Domain/1.0.0": {
+        "runtime": {
+          "FutureFund.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FutureFund.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FutureFund.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FutureFund.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

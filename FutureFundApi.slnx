@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FutureFund.Api/FutureFund.Api.csproj" />
+  <Project Path="FutureFund.Application/FutureFund.Application.csproj" />
+  <Project Path="FutureFund.Contracts/FutureFund.Contracts.csproj" />
+  <Project Path="FutureFund.Domain/FutureFund.Domain.csproj" />
+</Solution>

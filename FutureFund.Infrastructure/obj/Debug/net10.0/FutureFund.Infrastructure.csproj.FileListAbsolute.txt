@@ -1,0 +1,17 @@
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/bin/Debug/net10.0/FutureFund.Infrastructure.deps.json
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/bin/Debug/net10.0/FutureFund.Infrastructure.runtimeconfig.json
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/bin/Debug/net10.0/FutureFund.Infrastructure.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/bin/Debug/net10.0/FutureFund.Infrastructure.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/bin/Debug/net10.0/FutureFund.Domain.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/bin/Debug/net10.0/FutureFund.Domain.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFund.Infrastructure.csproj.AssemblyReference.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFund.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFund.Infrastructure.AssemblyInfoInputs.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFund.Infrastructure.AssemblyInfo.cs
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFund.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFu.632D04F9.Up2Date
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFund.Infrastructure.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/refint/FutureFund.Infrastructure.dll
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFund.Infrastructure.pdb
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/FutureFund.Infrastructure.genruntimeconfig.cache
+/Users/jayzelanngonzales/Documents/futurefund/FutureFund.Infrastructure/obj/Debug/net10.0/ref/FutureFund.Infrastructure.dll
